@@ -1,0 +1,57 @@
+:root {
+  /* Core Colors based on your screenshot */
+  --bg-dark: #09090b;       /* Deepest black for background */
+  --bg-sidebar: #000000;    /* Sidebar background */
+  --bg-card: #18181b;       /* Slightly lighter for inputs/cards */
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  
+  /* The MARVAS Brand Gradient/Color */
+  --accent-red: #ff4b4b;    
+  --accent-gradient: linear-gradient(135deg, #ff9a9e 0%, #ff4b4b 100%);
+  
+  /* Borders and Separators */
+  --border-color: #27272a;
+  
+  /* Dimensions */
+  --sidebar-width: 260px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* Prevent scrolling on the main body */
+}
+
+/* Scrollbar Styling for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Utility Class for the 'System Online' text */
+.system-status {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  font-weight: 400;
+}

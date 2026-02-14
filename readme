@@ -1,0 +1,2 @@
+If you haven't already, run npm install in your terminal to install the items in package.json.
+npm run dev
